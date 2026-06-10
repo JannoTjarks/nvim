@@ -77,7 +77,13 @@ return {
     },
     {
         "folke/which-key.nvim",
-        opts = {},
+        opts = {
+            plugins = {
+                spelling = {
+                    enabled = false
+                },
+            },
+        },
     },
     {
         "kevinhwang91/nvim-hlslens",
