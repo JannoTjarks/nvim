@@ -1,0 +1,32 @@
+vim.pack.add({ "https://github.com/catppuccin/nvim" })
+
+require("catppuccin").setup({
+    transparent_background = true,
+    no_italic = true,
+    no_bold = true,
+    no_underline = true,
+    integrations = {
+        cmp = true,
+        gitsigns = true,
+        grug_far = true,
+        indent_blankline = {
+            enabled = true,
+            colored_indent_levels = false,
+        },
+        markdown = true,
+        native_lsp = {
+            enabled = true,
+            inlay_hints = {
+                background = true,
+            },
+        },
+        telescope = {
+            enabled = true,
+        },
+        treesitter = true,
+        which_key = true,
+        mason = true,
+    },
+})
+
+vim.cmd.colorscheme("catppuccin-mocha")

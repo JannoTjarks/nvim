@@ -55,16 +55,11 @@
 ## File Movement
 | Keymap | Mode(s) | Mapping | Description |
 | --- | --- | --- | --- |
-| `<leader>a` | `N` | `function() harpoon:list():add() end` | Add current file to harpoon list |
-| `<leader>c` | `N` | `function() harpoon:list():add() end` | Clear harpoon list |
-| `<C-e>` | `N` | `function() harpoon.ui:toggle_quick_menu(harpoon:list()) end` | Open harpoon quick list |
-| `<leader>1` | `N` | `function() harpoon:list():select(1) end)` | Jump to file on harpoon list in position 1 |
-| `<leader>2` | `N` | `function() harpoon:list():select(2) end)` | Jump to file on harpoon list in position 2 |
-| `<leader>3` | `N` | `function() harpoon:list():select(3) end)` | Jump to file on harpoon list in position 3 |
-| `<leader>4` | `N` | `function() harpoon:list():select(4) end)` | Jump to file on harpoon list in position 4 |
-| `<leader>.` | `N` | `function() harpoon:list():next() end)` | Jump to next file on harpoon list |
-| `<leader>,` | `N` | `function() harpoon:list():prev() end)` | Jump to previous file on harpoon list |
-
+| `<leader>ff` | `N` | `require("telescope.builtin").find_files` | Lists files, respects .gitignore |
+| `<leader>fl` | `N` | `require("telescope.builtin").git_files` | Fuzzy search through the output of git ls-files command, respects .gitignore |
+| `<leader>fg` | `N` | `require("telescope.builtin").live_grep` | Search for a string and get results live as you type, respects .gitignore |
+| `<leader>fw` | `N` | `require("telescope.builtin").grep_string` | Searches for the string under your cursor in your current working directory |
+| `<leader>fb` | `N` | `require("telescope.builtin").buffers` | Lists open buffers in current neovim instance |
 
 ## Commodity
 | Keymap | Mode(s) | Mapping | Description |
