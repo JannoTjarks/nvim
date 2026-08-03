@@ -8,8 +8,8 @@ vim.api.nvim_create_autocmd("PackChanged", { callback = hooks })
 
 vim.pack.add({
     "https://github.com/nvim-lua/plenary.nvim",
-    "https://github.com/zbirenbaum/copilot.lua",
+    -- "https://github.com/zbirenbaum/copilot.lua",
     "https://github.com/CopilotC-Nvim/CopilotChat.nvim",
 })
-require("copilot").setup({})
+-- require("copilot").setup({})
 require("CopilotChat").setup()
