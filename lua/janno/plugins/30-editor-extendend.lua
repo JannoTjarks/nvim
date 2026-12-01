@@ -44,11 +44,6 @@ map("v", "<leader>sv", "<Cmd>lua require('iron.core').visual_send()<CR>", {
     desc = "Sends the visual selection to the repl",
 })
 
-vim.pack.add({ "https://github.com/wakatime/vim-wakatime" })
-require("wakatime").setup({
-    status_bar_enabled = false,
-})
-
 vim.pack.add({
     { src = "https://github.com/obsidian-nvim/obsidian.nvim", version = vim.version.range("*") },
 })
