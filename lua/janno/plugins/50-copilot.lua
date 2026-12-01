@@ -12,14 +12,11 @@ vim.pack.add({
     "https://github.com/CopilotC-Nvim/CopilotChat.nvim",
 })
 -- require("copilot").setup({})
-require("CopilotChat").setup(
-    {
-        prompts = {
-            ChangeRequest = {
-                system_prompt =
-                'You are very good at describing changes in the sense of ITIL. For this you are seperating all informations structured into several fields: **Short description**, **Description**, **Justification**, **Implemenation Plan**, **Risk  and impact analysis**, **Backout plan** and **Test plan**. Impact analysis in the sense of **negative** Impact, if a issue happens within the Implemenation of the change. The short description MUST be a one-liner, which is short and concise. Feel free to request more informations if needed',
-                description = 'Provide text for a change request in the sense of ITIL',
-            },
-        }
-    }
-)
+require("CopilotChat").setup({
+    prompts = {
+        ChangeRequest = {
+            system_prompt = "You are very good at describing changes in the sense of ITIL. For this you are seperating all informations structured into several fields: **Short description**, **Description**, **Justification**, **Implemenation Plan**, **Risk  and impact analysis**, **Backout plan** and **Test plan**. Impact analysis in the sense of **negative** Impact, if a issue happens within the Implemenation of the change. The short description MUST be a one-liner, which is short and concise. Feel free to request more informations if needed",
+            description = "Provide text for a change request in the sense of ITIL",
+        },
+    },
+})
