@@ -1,11 +1,3 @@
-local hooks = function(ev)
-    local name, kind = ev.data.spec.name, ev.data.kind
-    if name == "telescope-fzf-native.nvim" and (kind == "install" or kind == "update") then
-        vim.system({ "make" }, { cwd = ev.data.path }):wait()
-    end
-end
-vim.api.nvim_create_autocmd("PackChanged", { callback = hooks })
-
 vim.pack.add({
     "https://github.com/nvim-lua/plenary.nvim",
     "https://github.com/BurntSushi/ripgrep",
@@ -13,10 +5,11 @@ vim.pack.add({
         src = "https://github.com/nvim-telescope/telescope.nvim",
         version = vim.version.range("0.2.x"),
     },
+
+    -- It is necessary to run a make command after installation or update
     "https://github.com/nvim-telescope/telescope-fzf-native.nvim",
     "https://github.com/ANGkeith/telescope-terraform-doc.nvim",
 })
-
 require("telescope").setup({})
 require("telescope").load_extension("fzf")
 require("telescope").load_extension("terraform_doc")
